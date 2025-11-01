@@ -1,0 +1,10 @@
+a=input("Bạn tên là: ")
+b=int(input("Bạn sinh năm: "))
+c= 2025 - b
+d=int(input("Nhập số thứ 1 số để tính tổng, hiệu, tích, thương: "))
+e=int(input("Nhập thứ 2 số để tính tổng, hiệu, tích, thương: "))
+print("Bạn tên là", a, ", năm nay bạn", c," tuổi")
+print("Tổng của 2 số là: ", d+e)
+print("Hiệu của 2 số là: ", d-e)
+print("Tích của 2 số là: ", d*e)
+print("Thương của 2 số là: ", d/e)

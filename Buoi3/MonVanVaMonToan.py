@@ -1,0 +1,6 @@
+t=int(input("Nhập số  cuốn sách môn Toán có: "))
+v=int(input("Nhập số cuốn sách môn Văn: "))
+print(t+v)
+print(t-v)
+print(t*v)
+print(t/v)

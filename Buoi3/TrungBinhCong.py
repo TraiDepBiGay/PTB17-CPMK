@@ -1,0 +1,5 @@
+a=int(input("Nhập điểm môn KHTN để tính TBC: "))
+b=int(input("Nhập điểm môn Văn để tính TBC: "))
+c=int(input("Nhập điểm môn Toán để tính TBC: "))
+d=int(input("Nhập điểm môn TA để tính TBC: "))
+print("TBC của 4 môn là:",(a+b+c+d)/4)
